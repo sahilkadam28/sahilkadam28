@@ -1,5 +1,8 @@
 # 💫 About Me:
-I'm currently learning data analysis and data science<br>
+Bachelor of Engineering in Information Technology graduate with strong analytical skills and a passion for data-driven problemsolving. Proficient in Python, SQL, Advanced Excel, and Power BI, with hands-on experience in data cleaning, visualization, and
+exploratory data analysis. Passionate about transforming raw data into actionable insights through interactive dashboards,
+statistical analysis, and storytelling with data. Aspiring data analyst eager to apply analytical skills and contribute to data-driven
+decision-making processes.<br>
 
 
 ## 🌐 Socials:
