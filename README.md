@@ -1,21 +1,15 @@
-# 💫 About Me:
-Bachelor of Engineering in Information Technology graduate with strong analytical skills and a passion for data-driven problemsolving. Proficient in Python, SQL, Advanced Excel, and Power BI, with hands-on experience in data cleaning, visualization, and
-exploratory data analysis. Passionate about transforming raw data into actionable insights through interactive dashboards,
-statistical analysis, and storytelling with data. Aspiring data analyst eager to apply analytical skills and contribute to data-driven
-decision-making processes.<br>
+# Hi, I'm Sahil 👋 Data Analyst | SQL, Python, Power BI, Tableau
 
+I turn messy, real-world data into dashboards and models people actually use — not just notebooks that live on my laptop.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sahil_sk_3142) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sahil kadam) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sahilkadamsk28@gmail.com) 
+**Recent work:**
+🧠 [Signal Check](https://github.com/sahilkadam28/Signal-Check-A-Digital-Wellbeing-Estimator) — ML model (0.878 R²) predicting mental health scores from student habits, deployed live via FastAPI → [Try it](https://mental-health-score-1-9j70.onrender.com/)
+🏦 [Bank Loan Performance Analysis](https://github.com/sahilkadam28/Bank-Data-Analysis) — SQL, Power BI & Tableau dashboards on loan approvals, defaults, and risk
+🛒 [Blinkit Retail Sales Dashboard](https://github.com/sahilkadam28/Blinkit-Data-Analysis) — Power BI dashboard, $1.2M sales analyzed across outlets & products
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sahilkadam28&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sahilkadam28&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sahilkadam28&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Tech Stack:**
+`SQL` `Python` `Power BI` `Tableau` `Excel` `FastAPI` `Scikit-learn` `Git`
 
----
-[![](https://visitcount.itsvg.in/api?id=sahilkadam28&icon=0&color=0)](https://visitcount.itsvg.in)
+**Currently:** looking for my first full-time Data Analyst role. Open to chatting — reach out below.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+📫 [LinkedIn](https://linkedin.com/in/sahil-kadam28) · [Email](mailto:sahilkadamsk28@gmail.com)
